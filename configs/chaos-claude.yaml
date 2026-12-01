@@ -1,0 +1,11 @@
+name: chaos-claude
+corpus: datasets/arxiv.jsonl
+questions: questions.yaml
+llm: anthropic:claude-opus-5-5
+eval_llm: ollama:qwen2.5:7b
+modes: [naive, resilient]
+fault_rates: [0.0, 0.15, 0.3]
+max_subtasks: 3
+max_revisions: 1
+max_concurrency: 4
+seed: 0

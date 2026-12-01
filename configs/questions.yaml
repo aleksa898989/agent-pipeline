@@ -1,0 +1,10 @@
+- What techniques reduce hallucinations in retrieval-augmented generation?
+- How are large language models used as rerankers in search systems?
+- What are the main approaches to evaluating retrieval-augmented generation systems?
+- How do dense and sparse retrieval methods compare, and when are they combined?
+- What methods make long-context language models more efficient?
+- How are LLM-based agents evaluated on multi-step tasks?
+- How are large language models used for query rewriting or query expansion?
+- How is knowledge distillation used to train smaller language models?
+- What are the known weaknesses of using LLMs as judges or evaluators?
+- How do recommender systems use large language models?
